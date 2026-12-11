@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Banner de programação">
+  <img src="./assets/banner.svg" width="100%" alt="Banner animado: apresentação de Marcos Paulo (Smiith) sendo digitada em código Python">
 </p>
 
 <br>
