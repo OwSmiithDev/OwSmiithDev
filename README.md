@@ -4,19 +4,30 @@
 
 <br>
 
-## 🖖 Olá, meu nome é <strong>Marcos Paulo!</strong>
+## Marcos Paulo — Desenvolvedor Full Stack
 
-<h3>
-  Conhecido também como <strong>Smiith</strong>, sou apaixonado por tecnologia,
-  programação, automação e desenvolvimento de soluções.
-</h3>
+Desenvolvo **soluções sob medida para problemas de negócio**: sistemas web,
+integrações e automações que eliminam trabalho manual e aumentam a
+produtividade das equipes.
 
-- 💻 Explorando novas tecnologias e desenvolvendo projetos
-- 🎓 Formado em **Análise e Desenvolvimento de Sistemas** pela <a href="https://www.unip.br">UNIP</a>
-- 💼 Atualmente atuando como **Desenvolvedor Júnior**
-- 🤖 Automações e soluções de **IA com n8n e Python**
-- 🎨 Desenvolvimento **Frontend**
-- 🔗 Integrações e desenvolvimento de **APIs**
+**O que eu entrego**
+- **Integrações, APIs e MCP personalizados:** conecto sistemas, ERPs, WhatsApp
+  e serviços de IA com APIs REST, webhooks e servidores MCP feitos sob medida
+- **Automação e IA:** fluxos com n8n + Python que tiram tarefas repetitivas
+  da rotina da equipe
+- **Sistemas web completos:** do banco de dados à interface
+  - **Backend:** Python (Django), Node.js e TypeScript
+  - **Frontend:** React e TypeScript, interfaces rápidas e responsivas
+  - **Banco de dados:** PostgreSQL, modelagem, regras de acesso e performance
+
+**Atualmente:** Desenvolvedor Júnior na **Contel Engenharia**, construindo
+sistemas internos e automações que já estão em uso diário pelas equipes.
+
+**Formação:** Análise e Desenvolvimento de Sistemas — <a href="https://www.unip.br">UNIP</a>
+
+📫 [LinkedIn](https://www.linkedin.com/in/marcoscastrotech/) ·
+[contato@smiithtech.com.br](mailto:contato@smiithtech.com.br) ·
+aberto a projetos e oportunidades em desenvolvimento e automação
 
 ## 🚀 Minhas Skills
 
